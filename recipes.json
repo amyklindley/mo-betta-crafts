@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-11-27",
+ "fetched": "2026-11-28",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -15981,16 +15981,16 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
   },
   {
-   "id": "Disenchanting|Trivial 20 – 30|Enchanted Powder x1–x2, Mote of Magic x1–x2|Cinder Beetle Boots",
+   "id": "Disenchanting|Trivial 20 – 30|Enchanted Powder x0–x2, Mote of Magic x1–x2|Cinder Beetle Boots",
    "skill": "Disenchanting",
    "section": "Trivial 20 – 30",
-   "trivial": 30,
-   "name": "Enchanted Powder x1–x2, Mote of Magic x1–x2",
+   "trivial": 25,
+   "name": "Enchanted Powder x0–x2, Mote of Magic x1–x2",
    "makes": null,
    "results": [
     {
      "qty": 1,
-     "name": "Enchanted Powder x1–x2"
+     "name": "Enchanted Powder x0–x2"
     },
     {
      "qty": 1,
@@ -34856,7 +34856,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Poison_Making"
   },
   {
-   "id": "Poison Making|Extracts & Raw Components|Baneful Toxin Extract|One of: Szuurian Viper Venom Sac+Poisonous Spider Venom Sac+Snake Poison Gland",
+   "id": "Poison Making|Extracts & Raw Components|Baneful Toxin Extract|One of: Szuurian Viper Venom Sac+Poisonous Spider Venom Sac+Snake Poison Gland+Defiled Poison Gland",
    "skill": "Poison Making",
    "section": "Extracts & Raw Components",
    "trivial": 40,
@@ -34883,6 +34883,11 @@
      "qty": 1,
      "name": "Snake Poison Gland",
      "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Defiled Poison Gland",
+     "tool": false
     }
    ],
    "station": "",
@@ -34894,7 +34899,7 @@
    "id": "Poison Making|Extracts & Raw Components|Virulent Toxin Extract|One of: Deadly Spider Venom Sac+Asp Poison Gland",
    "skill": "Poison Making",
    "section": "Extracts & Raw Components",
-   "trivial": null,
+   "trivial": 65,
    "name": "Virulent Toxin Extract",
    "makes": 2,
    "results": [
@@ -35106,21 +35111,21 @@
    "section": "Ore Refining & Alloys",
    "trivial": 100,
    "name": "Steel Bar",
-   "makes": 1,
+   "makes": 4,
    "results": [
     {
-     "qty": 1,
+     "qty": 4,
      "name": "Steel Bar"
     }
    ],
    "ingredients": [
     {
-     "qty": 1,
+     "qty": 2,
      "name": "Iron Bar",
      "tool": false
     },
     {
-     "qty": 1,
+     "qty": 2,
      "name": "Coal",
      "tool": false
     },
@@ -35130,7 +35135,7 @@
      "tool": false
     }
    ],
-   "station": "Forge + Tempered Ingot Mold",
+   "station": "Forge + 4x Tempered Ingot Mold",
    "notes": "",
    "salvage": false,
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Smelting"
@@ -35300,7 +35305,7 @@
    ],
    "ingredients": [
     {
-     "qty": 6,
+     "qty": 4,
      "name": "Bronze Scraps",
      "tool": false
     }
