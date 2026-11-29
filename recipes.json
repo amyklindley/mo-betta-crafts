@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-11-28",
+ "fetched": "2026-11-29",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -9238,7 +9238,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 155 – 175|Iron Axe|Iron Bar+Flux",
+   "id": "Blacksmithing|Trivial 155 – 175|Iron Axe|Iron Bar+Flux+Tempered Axe Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 155 – 175",
    "trivial": null,
@@ -9259,6 +9259,11 @@
     {
      "qty": 1,
      "name": "Flux",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Tempered Axe Mold",
      "tool": false
     }
    ],
@@ -9478,7 +9483,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 180 – 200|Iron Longsword|Iron Bar+Flux",
+   "id": "Blacksmithing|Trivial 180 – 200|Iron Longsword|Iron Bar+Flux+Tempered Sword Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 180 – 200",
    "trivial": null,
@@ -9499,6 +9504,11 @@
     {
      "qty": 1,
      "name": "Flux",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Tempered Sword Mold",
      "tool": false
     }
    ],
