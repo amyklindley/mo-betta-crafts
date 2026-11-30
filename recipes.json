@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-11-29",
+ "fetched": "2026-11-30",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -6303,10 +6303,10 @@
    "section": "Trivial 55 – 75",
    "trivial": 65,
    "name": "Bronze Bracket",
-   "makes": 1,
+   "makes": 2,
    "results": [
     {
-     "qty": 1,
+     "qty": 2,
      "name": "Bronze Bracket"
     }
    ],
@@ -36069,7 +36069,7 @@
    "id": "Tailoring|Core Components|Enchanted Bolt of Cloth|Enchanted Cloth",
    "skill": "Tailoring",
    "section": "Core Components",
-   "trivial": null,
+   "trivial": 35,
    "name": "Enchanted Bolt of Cloth",
    "makes": 1,
    "results": [
