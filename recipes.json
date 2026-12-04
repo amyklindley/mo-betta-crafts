@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-03",
+ "fetched": "2026-12-04",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -39191,7 +39191,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Tailoring"
   },
   {
-   "id": "Tailoring|Umbral Armor|Umbral Gloves|Mote of Shadow+Veiled Fabric+Fine Linen Gloves",
+   "id": "Tailoring|Umbral Armor|Umbral Gloves|Mote of Shadow+Veiled Fabric+Fine Cotton Gloves",
    "skill": "Tailoring",
    "section": "Umbral Armor",
    "trivial": null,
@@ -39210,13 +39210,13 @@
      "tool": false
     },
     {
-     "qty": 3,
+     "qty": 4,
      "name": "Veiled Fabric",
      "tool": false
     },
     {
      "qty": 1,
-     "name": "Fine Linen Gloves",
+     "name": "Fine Cotton Gloves",
      "tool": false
     }
    ],
