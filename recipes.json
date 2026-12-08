@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-07",
+ "fetched": "2026-12-08",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -5383,7 +5383,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 30 – 50|Copper Axe|Copper Bar",
+   "id": "Blacksmithing|Trivial 30 – 50|Copper Axe|Copper Bar+Cracked Axe Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 30 – 50",
    "trivial": 30,
@@ -5400,6 +5400,11 @@
      "qty": 7,
      "name": "Copper Bar",
      "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Cracked Axe Mold",
+     "tool": false
     }
    ],
    "station": "Anvil",
@@ -5408,7 +5413,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 30 – 50|Copper Battle Axe|Copper Bar",
+   "id": "Blacksmithing|Trivial 30 – 50|Copper Battle Axe|Copper Bar+Cracked Axe Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 30 – 50",
    "trivial": 30,
@@ -5425,6 +5430,11 @@
      "qty": 9,
      "name": "Copper Bar",
      "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Cracked Axe Mold",
+     "tool": false
     }
    ],
    "station": "Anvil",
@@ -5433,7 +5443,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 30 – 50|Copper Scimitar|Copper Bar",
+   "id": "Blacksmithing|Trivial 30 – 50|Copper Scimitar|Copper Bar+Cracked Sword Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 30 – 50",
    "trivial": 30,
@@ -5449,6 +5459,11 @@
     {
      "qty": 7,
      "name": "Copper Bar",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Cracked Sword Mold",
      "tool": false
     }
    ],
