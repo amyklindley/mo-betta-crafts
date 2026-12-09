@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -7133,7 +7133,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 80 – 100|Bronze Scimitar|Bronze Bar+Flux",
+   "id": "Blacksmithing|Trivial 80 – 100|Bronze Scimitar|Bronze Bar+Flux+Hardened Sword Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 80 – 100",
    "trivial": 100,
@@ -7154,6 +7154,11 @@
     {
      "qty": 1,
      "name": "Flux",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Hardened Sword Mold",
      "tool": false
     }
    ],
