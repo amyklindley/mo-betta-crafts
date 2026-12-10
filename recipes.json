@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-09",
+ "fetched": "2026-12-10",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -7353,7 +7353,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 105 – 125|Bronze Spear|Bronze Bar+Flux",
+   "id": "Blacksmithing|Trivial 105 – 125|Bronze Spear|Bronze Bar+Flux+Hardened Spear Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 105 – 125",
    "trivial": 110,
@@ -7375,6 +7375,11 @@
      "qty": 1,
      "name": "Flux",
      "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Hardened Spear Mold",
+     "tool": false
     }
    ],
    "station": "Anvil",
@@ -7383,7 +7388,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 105 – 125|Bronze Trident|Bronze Bar+Flux",
+   "id": "Blacksmithing|Trivial 105 – 125|Bronze Trident|Bronze Bar+Flux+Hardened Trident Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 105 – 125",
    "trivial": 110,
@@ -7404,6 +7409,11 @@
     {
      "qty": 1,
      "name": "Flux",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Hardened Trident Mold",
      "tool": false
     }
    ],
@@ -12586,7 +12596,7 @@
    "id": "Carpentry|Trivial 25 – 40|Wooden Chair|Copper Nails+Wood Board+Wood Panel",
    "skill": "Carpentry",
    "section": "Trivial 25 – 40",
-   "trivial": null,
+   "trivial": 25,
    "name": "Wooden Chair",
    "makes": 1,
    "results": [
@@ -15900,6 +15910,35 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
   },
   {
+   "id": "Disenchanting|Trivial 0 – 10|Enchanted Powder x0–x2, Mote of Magic x1–x2|Cinder Beetle Boots",
+   "skill": "Disenchanting",
+   "section": "Trivial 0 – 10",
+   "trivial": null,
+   "name": "Enchanted Powder x0–x2, Mote of Magic x1–x2",
+   "makes": null,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Enchanted Powder x0–x2"
+    },
+    {
+     "qty": 1,
+     "name": "Mote of Magic x1–x2"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Cinder Beetle Boots",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
    "id": "Disenchanting|Trivial 15|Enchanted Powder x4–x5, Mote of Magic x0–x2|Emeraldscale Talonboots",
    "skill": "Disenchanting",
    "section": "Trivial 15",
@@ -15987,20 +16026,49 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
   },
   {
-   "id": "Disenchanting|Trivial 20 – 30|Magic Powder x~4, Mote of Magic x~1|Necrotic Chitin Pauldrons",
+   "id": "Disenchanting|Trivial 15|Enchanted Powder x4–x5, Mote of Magic x0–x2|Obadiah's Marchers",
    "skill": "Disenchanting",
-   "section": "Trivial 20 – 30",
-   "trivial": null,
-   "name": "Magic Powder x~4, Mote of Magic x~1",
+   "section": "Trivial 15",
+   "trivial": 15,
+   "name": "Enchanted Powder x4–x5, Mote of Magic x0–x2",
    "makes": null,
    "results": [
     {
      "qty": 1,
-     "name": "Magic Powder x~4"
+     "name": "Enchanted Powder x4–x5"
     },
     {
      "qty": 1,
-     "name": "Mote of Magic x~1"
+     "name": "Mote of Magic x0–x2"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Obadiah's Marchers",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 20 – 30|Magic Powder x4–x5, Glimmer of Magic x0–x2|Necrotic Chitin Pauldrons",
+   "skill": "Disenchanting",
+   "section": "Trivial 20 – 30",
+   "trivial": null,
+   "name": "Magic Powder x4–x5, Glimmer of Magic x0–x2",
+   "makes": null,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Magic Powder x4–x5"
+    },
+    {
+     "qty": 1,
+     "name": "Glimmer of Magic x0–x2"
     }
    ],
    "ingredients": [
@@ -16016,36 +16084,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
   },
   {
-   "id": "Disenchanting|Trivial 20 – 30|Enchanted Powder x0–x2, Mote of Magic x1–x2|Cinder Beetle Boots",
-   "skill": "Disenchanting",
-   "section": "Trivial 20 – 30",
-   "trivial": 25,
-   "name": "Enchanted Powder x0–x2, Mote of Magic x1–x2",
-   "makes": null,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Enchanted Powder x0–x2"
-    },
-    {
-     "qty": 1,
-     "name": "Mote of Magic x1–x2"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 1,
-     "name": "Cinder Beetle Boots",
-     "tool": false
-    }
-   ],
-   "station": "",
-   "notes": "",
-   "salvage": true,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
-  },
-  {
-   "id": "Disenchanting|Trivial 20 – 30|Magic Powder x4–x5, Glimmer of Magic x0–x2|Glinting Crystallized Magic",
+   "id": "Disenchanting|Trivial 20 – 30|Magic Powder x4–x5, Glimmer of Magic x0–x2|Dented Platinum Coin Pendant",
    "skill": "Disenchanting",
    "section": "Trivial 20 – 30",
    "trivial": 30,
@@ -16064,7 +16103,7 @@
    "ingredients": [
     {
      "qty": 1,
-     "name": "Glinting Crystallized Magic",
+     "name": "Dented Platinum Coin Pendant",
      "tool": false
     }
    ],
@@ -16103,7 +16142,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
   },
   {
-   "id": "Disenchanting|Trivial 20 – 30|Magic Powder x4–x5, Glimmer of Magic x0–x2|Dented Platinum Coin Pendant",
+   "id": "Disenchanting|Trivial 20 – 30|Magic Powder x4–x5, Glimmer of Magic x0–x2|Glinting Crystallized Magic",
    "skill": "Disenchanting",
    "section": "Trivial 20 – 30",
    "trivial": 30,
@@ -16122,7 +16161,65 @@
    "ingredients": [
     {
      "qty": 1,
-     "name": "Dented Platinum Coin Pendant",
+     "name": "Glinting Crystallized Magic",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 20 – 30|Magic Powder x4–x5, Glimmer of Magic x0–x2|Mantle of the Firstborn",
+   "skill": "Disenchanting",
+   "section": "Trivial 20 – 30",
+   "trivial": null,
+   "name": "Magic Powder x4–x5, Glimmer of Magic x0–x2",
+   "makes": null,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Magic Powder x4–x5"
+    },
+    {
+     "qty": 1,
+     "name": "Glimmer of Magic x0–x2"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Mantle of the Firstborn",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 20 – 30|Magic Powder x4–x5, Glimmer of Magic x0–x2|Murkraal's Legwraps",
+   "skill": "Disenchanting",
+   "section": "Trivial 20 – 30",
+   "trivial": 30,
+   "name": "Magic Powder x4–x5, Glimmer of Magic x0–x2",
+   "makes": null,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Magic Powder x4–x5"
+    },
+    {
+     "qty": 1,
+     "name": "Glimmer of Magic x0–x2"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Murkraal's Legwraps",
      "tool": false
     }
    ],
@@ -16219,6 +16316,164 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
   },
   {
+   "id": "Disenchanting|Trivial 35 – 45|Arcane Powder x4–x5, Spark of Magic x0–x2|Brinehand's Resized Greaves",
+   "skill": "Disenchanting",
+   "section": "Trivial 35 – 45",
+   "trivial": null,
+   "name": "Arcane Powder x4–x5, Spark of Magic x0–x2",
+   "makes": null,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Arcane Powder x4–x5"
+    },
+    {
+     "qty": 1,
+     "name": "Spark of Magic x0–x2"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Brinehand's Resized Greaves",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 35 – 45|Arcane Powder x4–x5, Spark of Magic x0–x2|Rivengard Tassets",
+   "skill": "Disenchanting",
+   "section": "Trivial 35 – 45",
+   "trivial": null,
+   "name": "Arcane Powder x4–x5, Spark of Magic x0–x2",
+   "makes": null,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Arcane Powder x4–x5"
+    },
+    {
+     "qty": 1,
+     "name": "Spark of Magic x0–x2"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Rivengard Tassets",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 35 – 45|Arcane Powder|Drakescale Adept's Veil",
+   "skill": "Disenchanting",
+   "section": "Trivial 35 – 45",
+   "trivial": null,
+   "name": "Arcane Powder",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Arcane Powder"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Drakescale Adept's Veil",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 35 – 45|Arcane Powder|Drakescale Conjurer's Veil",
+   "skill": "Disenchanting",
+   "section": "Trivial 35 – 45",
+   "trivial": null,
+   "name": "Arcane Powder",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Arcane Powder"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Drakescale Conjurer's Veil",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 35 – 45|Arcane Powder|Drakescale Mendicants's Totem",
+   "skill": "Disenchanting",
+   "section": "Trivial 35 – 45",
+   "trivial": null,
+   "name": "Arcane Powder",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Arcane Powder"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Drakescale Mendicants's Totem",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 35 – 45|Arcane Powder|Drakescale Seeker's Totem",
+   "skill": "Disenchanting",
+   "section": "Trivial 35 – 45",
+   "trivial": null,
+   "name": "Arcane Powder",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Arcane Powder"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Drakescale Seeker's Totem",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
    "id": "Disenchanting|Trivial 50 – 60+|Astral Powder x4–x5, Echo of Magic x0–x2|Brilliant Crystallized Magic",
    "skill": "Disenchanting",
    "section": "Trivial 50 – 60+",
@@ -16268,6 +16523,35 @@
     {
      "qty": 1,
      "name": "Mystic Frond",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 50 – 60+|Astral Powder x4–x5, Echo of Magic x0–x2|Captain's Mail Boots",
+   "skill": "Disenchanting",
+   "section": "Trivial 50 – 60+",
+   "trivial": null,
+   "name": "Astral Powder x4–x5, Echo of Magic x0–x2",
+   "makes": null,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Astral Powder x4–x5"
+    },
+    {
+     "qty": 1,
+     "name": "Echo of Magic x0–x2"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Captain's Mail Boots",
      "tool": false
     }
    ],
