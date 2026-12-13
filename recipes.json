@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -822,7 +822,7 @@
      "tool": false
     },
     {
-     "qty": 1,
+     "qty": 2,
      "name": "Sylvine Powder",
      "tool": false
     },
@@ -957,7 +957,7 @@
    ],
    "ingredients": [
     {
-     "qty": 1,
+     "qty": 2,
      "name": "Lionleaf Powder",
      "tool": false
     },
@@ -1032,7 +1032,7 @@
      "tool": false
     },
     {
-     "qty": 1,
+     "qty": 2,
      "name": "Nomad's Grace Powder",
      "tool": false
     },
@@ -16258,31 +16258,6 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
   },
   {
-   "id": "Disenchanting|Trivial 20 – 30|Magic Powder|Gildclaw Mercenary's Coif",
-   "skill": "Disenchanting",
-   "section": "Trivial 20 – 30",
-   "trivial": null,
-   "name": "Magic Powder",
-   "makes": 1,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Magic Powder"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 1,
-     "name": "Gildclaw Mercenary's Coif",
-     "tool": false
-    }
-   ],
-   "station": "",
-   "notes": "",
-   "salvage": true,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
-  },
-  {
    "id": "Disenchanting|Trivial 35 – 45|Arcane Powder x4–x5, Spark of Magic x0–x2|Shining Crystallized Magic",
    "skill": "Disenchanting",
    "section": "Trivial 35 – 45",
@@ -16370,7 +16345,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
   },
   {
-   "id": "Disenchanting|Trivial 35 – 45|Arcane Powder x4–x5, Spark of Magic x0–x2|Gleaming Priest's Loop",
+   "id": "Disenchanting|Trivial 35 – 45|Arcane Powder x4–x5, Spark of Magic x0–x2|Pristine Gold Carapace",
    "skill": "Disenchanting",
    "section": "Trivial 35 – 45",
    "trivial": null,
@@ -16389,7 +16364,7 @@
    "ingredients": [
     {
      "qty": 1,
-     "name": "Gleaming Priest's Loop",
+     "name": "Pristine Gold Carapace",
      "tool": false
     }
    ],
@@ -16399,7 +16374,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
   },
   {
-   "id": "Disenchanting|Trivial 35 – 45|Arcane Powder x4–x5, Spark of Magic x0–x2|Polar Bear Cloak",
+   "id": "Disenchanting|Trivial 35 – 45|Arcane Powder x4–x5, Spark of Magic x0–x2|Pristine Silver Carapace",
    "skill": "Disenchanting",
    "section": "Trivial 35 – 45",
    "trivial": null,
@@ -16418,7 +16393,7 @@
    "ingredients": [
     {
      "qty": 1,
-     "name": "Polar Bear Cloak",
+     "name": "Pristine Silver Carapace",
      "tool": false
     }
    ],
@@ -16448,6 +16423,35 @@
     {
      "qty": 1,
      "name": "Rivengard Tassets",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 35 – 45|Arcane Powder x4–x5, Spark of Magic x0–x2|Smuggler's Jerkin",
+   "skill": "Disenchanting",
+   "section": "Trivial 35 – 45",
+   "trivial": null,
+   "name": "Arcane Powder x4–x5, Spark of Magic x0–x2",
+   "makes": null,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Arcane Powder x4–x5"
+    },
+    {
+     "qty": 1,
+     "name": "Spark of Magic x0–x2"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Smuggler's Jerkin",
      "tool": false
     }
    ],
@@ -16644,7 +16648,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
   },
   {
-   "id": "Disenchanting|Trivial 50 – 60+|Astral Powder x4–x5, Echo of Magic x0–x2|Krozzik's Shoulderguards",
+   "id": "Disenchanting|Trivial 50 – 60+|Astral Powder x4–x5, Echo of Magic x0–x2|Greaves of the Entrusted",
    "skill": "Disenchanting",
    "section": "Trivial 50 – 60+",
    "trivial": null,
@@ -16663,7 +16667,65 @@
    "ingredients": [
     {
      "qty": 1,
-     "name": "Krozzik's Shoulderguards",
+     "name": "Greaves of the Entrusted",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 50 – 60+|Astral Powder x4–x5, Echo of Magic x0–x2|Rampaging Spaulders",
+   "skill": "Disenchanting",
+   "section": "Trivial 50 – 60+",
+   "trivial": null,
+   "name": "Astral Powder x4–x5, Echo of Magic x0–x2",
+   "makes": null,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Astral Powder x4–x5"
+    },
+    {
+     "qty": 1,
+     "name": "Echo of Magic x0–x2"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Rampaging Spaulders",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": true,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Disenchanting"
+  },
+  {
+   "id": "Disenchanting|Trivial 50 – 60+|Astral Powder x4–x5, Echo of Magic x0–x2|Rat-Skin Warhood",
+   "skill": "Disenchanting",
+   "section": "Trivial 50 – 60+",
+   "trivial": null,
+   "name": "Astral Powder x4–x5, Echo of Magic x0–x2",
+   "makes": null,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Astral Powder x4–x5"
+    },
+    {
+     "qty": 1,
+     "name": "Echo of Magic x0–x2"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Rat-Skin Warhood",
      "tool": false
     }
    ],
