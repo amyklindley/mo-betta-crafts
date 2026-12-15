@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-14",
+ "fetched": "2026-12-15",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -2908,10 +2908,10 @@
    "section": "Trivial 5 – 20",
    "trivial": 5,
    "name": "Brittle Sharpening Stone",
-   "makes": 1,
+   "makes": 3,
    "results": [
     {
-     "qty": 1,
+     "qty": 3,
      "name": "Brittle Sharpening Stone"
     }
    ],
@@ -6688,22 +6688,27 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 80 – 100|Jagged Sharpening Stone|Jagged Stone",
+   "id": "Blacksmithing|Trivial 80 – 100|Jagged Sharpening Stone|Jagged Stone+Clear Fish Oil",
    "skill": "Blacksmithing",
    "section": "Trivial 80 – 100",
    "trivial": 80,
    "name": "Jagged Sharpening Stone",
-   "makes": 1,
+   "makes": 3,
    "results": [
     {
-     "qty": 1,
+     "qty": 3,
      "name": "Jagged Sharpening Stone"
     }
    ],
    "ingredients": [
     {
-     "qty": 4,
+     "qty": 3,
      "name": "Jagged Stone",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Clear Fish Oil",
      "tool": false
     }
    ],
@@ -8888,10 +8893,10 @@
    "section": "Trivial 155 – 175",
    "trivial": 155,
    "name": "Weighty Sharpening Stone",
-   "makes": 1,
+   "makes": 3,
    "results": [
     {
-     "qty": 1,
+     "qty": 3,
      "name": "Weighty Sharpening Stone"
     }
    ],
@@ -10518,22 +10523,27 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 230 – 250|Rigid Sharpening Stone|Rigid Stone",
+   "id": "Blacksmithing|Trivial 230 – 250|Rigid Sharpening Stone|Rigid Stone+Exceptional Fish Oil",
    "skill": "Blacksmithing",
    "section": "Trivial 230 – 250",
    "trivial": 230,
    "name": "Rigid Sharpening Stone",
-   "makes": 1,
+   "makes": 3,
    "results": [
     {
-     "qty": 1,
+     "qty": 3,
      "name": "Rigid Sharpening Stone"
     }
    ],
    "ingredients": [
     {
-     "qty": 4,
+     "qty": 3,
      "name": "Rigid Stone",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Exceptional Fish Oil",
      "tool": false
     }
    ],
