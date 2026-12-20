@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-19",
+ "fetched": "2026-12-20",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -10591,7 +10591,7 @@
    "id": "Blacksmithing|Trivial 230 – 250|Steel Chain Links|Steel Bar+Smithing Pliers",
    "skill": "Blacksmithing",
    "section": "Trivial 230 – 250",
-   "trivial": null,
+   "trivial": 230,
    "name": "Steel Chain Links",
    "makes": 1,
    "results": [
@@ -10621,7 +10621,7 @@
    "id": "Blacksmithing|Trivial 230 – 250|Steel Fasteners|Steel Bar",
    "skill": "Blacksmithing",
    "section": "Trivial 230 – 250",
-   "trivial": null,
+   "trivial": 230,
    "name": "Steel Fasteners",
    "makes": 1,
    "results": [
@@ -10643,10 +10643,70 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
+   "id": "Blacksmithing|Trivial 230 – 250|Platinum Chain Links|Platinum Bar+Smithing Pliers",
+   "skill": "Blacksmithing",
+   "section": "Trivial 230 – 250",
+   "trivial": 230,
+   "name": "Platinum Chain Links",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Platinum Chain Links"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 4,
+     "name": "Platinum Bar",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Smithing Pliers",
+     "tool": true
+    }
+   ],
+   "station": "Anvil",
+   "notes": "Precious Metals",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
+  },
+  {
+   "id": "Blacksmithing|Trivial 230 – 250|Platinum Plate|Platinum Bar+Smithing Hammer",
+   "skill": "Blacksmithing",
+   "section": "Trivial 230 – 250",
+   "trivial": 230,
+   "name": "Platinum Plate",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Platinum Plate"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 6,
+     "name": "Platinum Bar",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Smithing Hammer",
+     "tool": true
+    }
+   ],
+   "station": "Anvil",
+   "notes": "Precious Metals",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
+  },
+  {
    "id": "Blacksmithing|Trivial 230 – 250|Steel Plate|Steel Bar+Smithing Hammer",
    "skill": "Blacksmithing",
    "section": "Trivial 230 – 250",
-   "trivial": null,
+   "trivial": 230,
    "name": "Steel Plate",
    "makes": 1,
    "results": [
@@ -10807,7 +10867,7 @@
    ],
    "ingredients": [
     {
-     "qty": 3,
+     "qty": 8,
      "name": "Steel Bar",
      "tool": false
     }
@@ -10818,7 +10878,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 230 – 250|Steel Dagger|Steel Bar+Flux",
+   "id": "Blacksmithing|Trivial 230 – 250|Steel Dagger|Steel Bar+Flux+Annealed Dagger Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 230 – 250",
    "trivial": 240,
@@ -10839,6 +10899,11 @@
     {
      "qty": 1,
      "name": "Flux",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Annealed Dagger Mold",
      "tool": false
     }
    ],
@@ -11028,7 +11093,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 230 – 250|Steel Axe|Steel Bar+Flux",
+   "id": "Blacksmithing|Trivial 230 – 250|Steel Axe|Steel Bar+Flux+Annealed Axe Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 230 – 250",
    "trivial": 250,
@@ -11049,6 +11114,11 @@
     {
      "qty": 1,
      "name": "Flux",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Annealed Axe Mold",
      "tool": false
     }
    ],
@@ -11144,66 +11214,6 @@
    ],
    "station": "Anvil",
    "notes": "",
-   "salvage": false,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
-  },
-  {
-   "id": "Blacksmithing|Trivial 230 – 250|Platinum Chain Links|Platinum Bar+Smithing Pliers",
-   "skill": "Blacksmithing",
-   "section": "Trivial 230 – 250",
-   "trivial": null,
-   "name": "Platinum Chain Links",
-   "makes": 1,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Platinum Chain Links"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 4,
-     "name": "Platinum Bar",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Smithing Pliers",
-     "tool": true
-    }
-   ],
-   "station": "Anvil",
-   "notes": "Precious Metals",
-   "salvage": false,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
-  },
-  {
-   "id": "Blacksmithing|Trivial 230 – 250|Platinum Plate|Platinum Bar+Smithing Hammer",
-   "skill": "Blacksmithing",
-   "section": "Trivial 230 – 250",
-   "trivial": null,
-   "name": "Platinum Plate",
-   "makes": 1,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Platinum Plate"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 6,
-     "name": "Platinum Bar",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Smithing Hammer",
-     "tool": true
-    }
-   ],
-   "station": "Anvil",
-   "notes": "Precious Metals",
    "salvage": false,
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
@@ -13061,7 +13071,7 @@
    "id": "Carpentry|Trivial 80 – 100|Fine Wood Stool|Copper Nails+Fine Wood Board+Fine Wood Panel",
    "skill": "Carpentry",
    "section": "Trivial 80 – 100",
-   "trivial": null,
+   "trivial": 90,
    "name": "Fine Wood Stool",
    "makes": 1,
    "results": [
