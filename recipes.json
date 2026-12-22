@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-21",
+ "fetched": "2026-12-22",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -2043,41 +2043,6 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
   },
   {
-   "id": "Alchemy|Trivial 141 – 220+|Potion of the Gravewalker|Last Breath Powder+Zombie Skin+Annealed Vial",
-   "skill": "Alchemy",
-   "section": "Trivial 141 – 220+",
-   "trivial": null,
-   "name": "Potion of the Gravewalker",
-   "makes": 1,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Potion of the Gravewalker"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 2,
-     "name": "Last Breath Powder",
-     "tool": false
-    },
-    {
-     "qty": 2,
-     "name": "Zombie Skin",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Annealed Vial",
-     "tool": false
-    }
-   ],
-   "station": "Cauldron",
-   "notes": "Render unseen by the undead for up to 10 minutes.",
-   "salvage": false,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
-  },
-  {
    "id": "Alchemy|Trivial 141 – 220+|Serum of Agility|Stygian Moss Powder+Shadeshroom Powder+Annealed Vial",
    "skill": "Alchemy",
    "section": "Trivial 141 – 220+",
@@ -2363,6 +2328,146 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
   },
   {
+   "id": "Alchemy|Trivial 141 – 220+|Cleansing Resin|Resin+Powdered Pestilence",
+   "skill": "Alchemy",
+   "section": "Trivial 141 – 220+",
+   "trivial": null,
+   "name": "Cleansing Resin",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Cleansing Resin"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Resin",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Powdered Pestilence",
+     "tool": false
+    }
+   ],
+   "station": "Cauldron",
+   "notes": "Quested recipe",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
+  },
+  {
+   "id": "Alchemy|Trivial 141 – 220+|Tincture of Wrath|Stygian Moss Powder+Basilisk Tooth+Deep Sea Devourer+Tempered Vial",
+   "skill": "Alchemy",
+   "section": "Trivial 141 – 220+",
+   "trivial": null,
+   "name": "Tincture of Wrath",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Tincture of Wrath"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 2,
+     "name": "Stygian Moss Powder",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Basilisk Tooth",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Deep Sea Devourer",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Tempered Vial",
+     "tool": false
+    }
+   ],
+   "station": "Cauldron",
+   "notes": "",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
+  },
+  {
+   "id": "Alchemy|Trivial 141 – 220+|Greater Serum of Dexterity|Last Breath Powder+Ethtongue Powder+Tempered Vial",
+   "skill": "Alchemy",
+   "section": "Trivial 141 – 220+",
+   "trivial": null,
+   "name": "Greater Serum of Dexterity",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Greater Serum of Dexterity"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 2,
+     "name": "Last Breath Powder",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Ethtongue Powder",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Tempered Vial",
+     "tool": false
+    }
+   ],
+   "station": "Cauldron",
+   "notes": "+20 DEX for 1 hour (Level 40).",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
+  },
+  {
+   "id": "Alchemy|Trivial 141 – 220+|Potion of the Pygmy|Shadeshroom Powder+Myconid Spore+Annealed Vial",
+   "skill": "Alchemy",
+   "section": "Trivial 141 – 220+",
+   "trivial": null,
+   "name": "Potion of the Pygmy",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Potion of the Pygmy"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 6,
+     "name": "Shadeshroom Powder",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Myconid Spore",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Annealed Vial",
+     "tool": false
+    }
+   ],
+   "station": "Cauldron",
+   "notes": "Shrink your overall size by 20% for 1 hour.",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
+  },
+  {
    "id": "Alchemy|Trivial 141 – 220+|Exceptional Wood Finish|Exceptional Fish Oil+Resin",
    "skill": "Alchemy",
    "section": "Trivial 141 – 220+",
@@ -2493,116 +2598,6 @@
     },
     {
      "qty": 3,
-     "name": "Tempered Vial",
-     "tool": false
-    }
-   ],
-   "station": "Cauldron",
-   "notes": "",
-   "salvage": false,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
-  },
-  {
-   "id": "Alchemy|Trivial 141 – 220+|Greater Serum of Dexterity|Last Breath Powder+Ethtongue Powder+Tempered Vial",
-   "skill": "Alchemy",
-   "section": "Trivial 141 – 220+",
-   "trivial": null,
-   "name": "Greater Serum of Dexterity",
-   "makes": 1,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Greater Serum of Dexterity"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 2,
-     "name": "Last Breath Powder",
-     "tool": false
-    },
-    {
-     "qty": 2,
-     "name": "Ethtongue Powder",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Tempered Vial",
-     "tool": false
-    }
-   ],
-   "station": "Cauldron",
-   "notes": "+20 DEX for 1 hour (Level 40).",
-   "salvage": false,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
-  },
-  {
-   "id": "Alchemy|Trivial 141 – 220+|Potion of the Pygmy|Shadeshroom Powder+Myconid Spore+Annealed Vial",
-   "skill": "Alchemy",
-   "section": "Trivial 141 – 220+",
-   "trivial": null,
-   "name": "Potion of the Pygmy",
-   "makes": 1,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Potion of the Pygmy"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 6,
-     "name": "Shadeshroom Powder",
-     "tool": false
-    },
-    {
-     "qty": 2,
-     "name": "Myconid Spore",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Annealed Vial",
-     "tool": false
-    }
-   ],
-   "station": "Cauldron",
-   "notes": "Shrink your overall size by 20% for 1 hour.",
-   "salvage": false,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
-  },
-  {
-   "id": "Alchemy|Trivial 141 – 220+|Tincture of Wrath|Stygian Moss Powder+Basilisk Tooth+Deep Sea Devourer+Tempered Vial",
-   "skill": "Alchemy",
-   "section": "Trivial 141 – 220+",
-   "trivial": null,
-   "name": "Tincture of Wrath",
-   "makes": 1,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Tincture of Wrath"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 2,
-     "name": "Stygian Moss Powder",
-     "tool": false
-    },
-    {
-     "qty": 2,
-     "name": "Basilisk Tooth",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Deep Sea Devourer",
-     "tool": false
-    },
-    {
-     "qty": 1,
      "name": "Tempered Vial",
      "tool": false
     }
@@ -2749,6 +2744,41 @@
    ],
    "station": "Cauldron",
    "notes": "",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
+  },
+  {
+   "id": "Alchemy|Trivial 141 – 220+|Potion of the Gravewalker|Last Breath Powder+Zombie Skin+Annealed Vial",
+   "skill": "Alchemy",
+   "section": "Trivial 141 – 220+",
+   "trivial": null,
+   "name": "Potion of the Gravewalker",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Potion of the Gravewalker"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 2,
+     "name": "Last Breath Powder",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Zombie Skin",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Annealed Vial",
+     "tool": false
+    }
+   ],
+   "station": "Cauldron",
+   "notes": "Render unseen by the undead for up to 10 minutes.",
    "salvage": false,
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
   },
@@ -11888,7 +11918,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 275 – 295|Steel War Lance|Steel Bar+Flux",
+   "id": "Blacksmithing|Trivial 275 – 295|Steel War Lance|Steel Bar+Flux+Annealed Spear Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 275 – 295",
    "trivial": null,
@@ -11909,6 +11939,11 @@
     {
      "qty": 1,
      "name": "Flux",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Annealed Spear Mold",
      "tool": false
     }
    ],
@@ -35509,6 +35544,36 @@
     {
      "qty": 1,
      "name": "Cloth Scraps",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Survival"
+  },
+  {
+   "id": "Survival|Torches & Utility|Torch of Purification|Wood+Cleansing Resin",
+   "skill": "Survival",
+   "section": "Torches & Utility",
+   "trivial": null,
+   "name": "Torch of Purification",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Torch of Purification"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Wood",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Cleansing Resin",
      "tool": false
     }
    ],
