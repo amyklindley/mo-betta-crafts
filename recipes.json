@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-23",
+ "fetched": "2026-12-25",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -13186,7 +13186,7 @@
    "id": "Carpentry|Trivial 80 – 100|Fine Wood Storage Crate|Copper Nails+Fine Wood Panel+Fine Wood Frame",
    "skill": "Carpentry",
    "section": "Trivial 80 – 100",
-   "trivial": null,
+   "trivial": 105,
    "name": "Fine Wood Storage Crate",
    "makes": 1,
    "results": [
