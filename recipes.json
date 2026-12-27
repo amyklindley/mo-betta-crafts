@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-26",
+ "fetched": "2026-12-27",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -2468,6 +2468,81 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
   },
   {
+   "id": "Alchemy|Trivial 141 – 220+|Greater Serum of Wisdom|Magebloom Powder+Last Breath Powder+Spotted Angelfish+Tempered Vial",
+   "skill": "Alchemy",
+   "section": "Trivial 141 – 220+",
+   "trivial": null,
+   "name": "Greater Serum of Wisdom",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Greater Serum of Wisdom"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Magebloom Powder",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Last Breath Powder",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Spotted Angelfish",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Tempered Vial",
+     "tool": false
+    }
+   ],
+   "station": "Cauldron",
+   "notes": "",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
+  },
+  {
+   "id": "Alchemy|Trivial 141 – 220+|Scarlet Red Dye|Ruby Powder+Phoenix Flower Powder+Runed Flask",
+   "skill": "Alchemy",
+   "section": "Trivial 141 – 220+",
+   "trivial": null,
+   "name": "Scarlet Red Dye",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Scarlet Red Dye"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Ruby Powder",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Phoenix Flower Powder",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Runed Flask",
+     "tool": false
+    }
+   ],
+   "station": "Cauldron",
+   "notes": "",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
+  },
+  {
    "id": "Alchemy|Trivial 141 – 220+|Exceptional Wood Finish|Exceptional Fish Oil+Resin",
    "skill": "Alchemy",
    "section": "Trivial 141 – 220+",
@@ -2599,41 +2674,6 @@
     {
      "qty": 3,
      "name": "Tempered Vial",
-     "tool": false
-    }
-   ],
-   "station": "Cauldron",
-   "notes": "",
-   "salvage": false,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
-  },
-  {
-   "id": "Alchemy|Trivial 141 – 220+|Scarlet Red Dye|Ruby Powder+Phoenix Flower Powder+Runed Flask",
-   "skill": "Alchemy",
-   "section": "Trivial 141 – 220+",
-   "trivial": null,
-   "name": "Scarlet Red Dye",
-   "makes": 1,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Scarlet Red Dye"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 1,
-     "name": "Ruby Powder",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Phoenix Flower Powder",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Runed Flask",
      "tool": false
     }
    ],
@@ -2779,46 +2819,6 @@
    ],
    "station": "Cauldron",
    "notes": "Render unseen by the undead for up to 10 minutes.",
-   "salvage": false,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
-  },
-  {
-   "id": "Alchemy|Trivial 141 – 220+|Greater Serum of Wisdom|Magebloom Powder+Last Breath Powder+Spotted Angelfish+Tempered Vial",
-   "skill": "Alchemy",
-   "section": "Trivial 141 – 220+",
-   "trivial": null,
-   "name": "Greater Serum of Wisdom",
-   "makes": 1,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Greater Serum of Wisdom"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 1,
-     "name": "Magebloom Powder",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Last Breath Powder",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Spotted Angelfish",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Tempered Vial",
-     "tool": false
-    }
-   ],
-   "station": "Cauldron",
-   "notes": "",
    "salvage": false,
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Alchemy"
   },
@@ -13384,6 +13384,161 @@
     {
      "qty": 2,
      "name": "Fine Wood Panel",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Carpentry"
+  },
+  {
+   "id": "Carpentry|Trivial 105 – 130+|Fine Animal Cart|Copper Nails+Fine Wood Frame+Fine Wood Panel+Fine Wood Board",
+   "skill": "Carpentry",
+   "section": "Trivial 105 – 130+",
+   "trivial": null,
+   "name": "Fine Animal Cart",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Fine Animal Cart"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 2,
+     "name": "Copper Nails",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Fine Wood Frame",
+     "tool": false
+    },
+    {
+     "qty": 4,
+     "name": "Fine Wood Panel",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Fine Wood Board",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Carpentry"
+  },
+  {
+   "id": "Carpentry|Trivial 105 – 130+|Fine Wood Bookshelf|Copper Nails+Fine Wood Board+Fine Wood Panel",
+   "skill": "Carpentry",
+   "section": "Trivial 105 – 130+",
+   "trivial": null,
+   "name": "Fine Wood Bookshelf",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Fine Wood Bookshelf"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 4,
+     "name": "Copper Nails",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Fine Wood Board",
+     "tool": false
+    },
+    {
+     "qty": 4,
+     "name": "Fine Wood Panel",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Carpentry"
+  },
+  {
+   "id": "Carpentry|Trivial 105 – 130+|Fine Wood Wardrobe|Copper Nails+Fine Wood Panel+Fine Wood Panel+Bronze Hinge",
+   "skill": "Carpentry",
+   "section": "Trivial 105 – 130+",
+   "trivial": null,
+   "name": "Fine Wood Wardrobe",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Fine Wood Wardrobe"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 2,
+     "name": "Copper Nails",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Fine Wood Panel",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Fine Wood Panel",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Bronze Hinge",
+     "tool": false
+    }
+   ],
+   "station": "",
+   "notes": "",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Carpentry"
+  },
+  {
+   "id": "Carpentry|Trivial 105 – 130+|Fine Wood Storefront|Copper Nails+Fine Wood Panel+Fine Wood Frame+Bronze Hinge",
+   "skill": "Carpentry",
+   "section": "Trivial 105 – 130+",
+   "trivial": null,
+   "name": "Fine Wood Storefront",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Fine Wood Storefront"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 2,
+     "name": "Copper Nails",
+     "tool": false
+    },
+    {
+     "qty": 3,
+     "name": "Fine Wood Panel",
+     "tool": false
+    },
+    {
+     "qty": 3,
+     "name": "Fine Wood Frame",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Bronze Hinge",
      "tool": false
     }
    ],
