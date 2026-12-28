@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-27",
+ "fetched": "2026-12-28",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -11932,7 +11932,7 @@
    ],
    "ingredients": [
     {
-     "qty": 9,
+     "qty": 8,
      "name": "Steel Bar",
      "tool": false
     },
@@ -12188,7 +12188,7 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 275 – 295|Steel Maul|Steel Bar+Flux",
+   "id": "Blacksmithing|Trivial 275 – 295|Steel Maul|Steel Bar+Flux+Annealed Mace Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 275 – 295",
    "trivial": null,
@@ -12202,13 +12202,18 @@
    ],
    "ingredients": [
     {
-     "qty": 9,
+     "qty": 8,
      "name": "Steel Bar",
      "tool": false
     },
     {
      "qty": 1,
      "name": "Flux",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Annealed Mace Mold",
      "tool": false
     }
    ],
