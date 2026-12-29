@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-28",
+ "fetched": "2026-12-29",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -11921,7 +11921,7 @@
    "id": "Blacksmithing|Trivial 275 – 295|Steel War Lance|Steel Bar+Flux+Annealed Spear Mold",
    "skill": "Blacksmithing",
    "section": "Trivial 275 – 295",
-   "trivial": null,
+   "trivial": 280,
    "name": "Steel War Lance",
    "makes": 1,
    "results": [
