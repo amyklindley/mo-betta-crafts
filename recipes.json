@@ -1,6 +1,6 @@
 {
  "source": "https://monstersandmemories.miraheze.org (community wiki, CC BY-SA)",
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "recipes": [
   {
    "id": "Alchemy|Mortar and Pestle Combines (Powders)|Coarse Blue Diamond Powder|Chipped Blue Diamond",
@@ -12158,71 +12158,6 @@
    "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
   },
   {
-   "id": "Blacksmithing|Trivial 275 – 295|Steel Greatsword|Steel Bar+Flux",
-   "skill": "Blacksmithing",
-   "section": "Trivial 275 – 295",
-   "trivial": null,
-   "name": "Steel Greatsword",
-   "makes": 1,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Steel Greatsword"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 9,
-     "name": "Steel Bar",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Flux",
-     "tool": false
-    }
-   ],
-   "station": "Anvil",
-   "notes": "",
-   "salvage": false,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
-  },
-  {
-   "id": "Blacksmithing|Trivial 275 – 295|Steel Maul|Steel Bar+Flux+Annealed Mace Mold",
-   "skill": "Blacksmithing",
-   "section": "Trivial 275 – 295",
-   "trivial": null,
-   "name": "Steel Maul",
-   "makes": 1,
-   "results": [
-    {
-     "qty": 1,
-     "name": "Steel Maul"
-    }
-   ],
-   "ingredients": [
-    {
-     "qty": 8,
-     "name": "Steel Bar",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Flux",
-     "tool": false
-    },
-    {
-     "qty": 1,
-     "name": "Annealed Mace Mold",
-     "tool": false
-    }
-   ],
-   "station": "Anvil",
-   "notes": "",
-   "salvage": false,
-   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
-  },
-  {
    "id": "Blacksmithing|Trivial 275 – 295|Steel Chain Tunic|Steel Chain Links+Padded Leather Strap",
    "skill": "Blacksmithing",
    "section": "Trivial 275 – 295",
@@ -12334,6 +12269,76 @@
     {
      "qty": 3,
      "name": "Padded Leather Strap",
+     "tool": false
+    }
+   ],
+   "station": "Anvil",
+   "notes": "",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
+  },
+  {
+   "id": "Blacksmithing|Trivial 275 – 295|Steel Greatsword|Steel Bar+Flux+Annealed Sword Mold",
+   "skill": "Blacksmithing",
+   "section": "Trivial 275 – 295",
+   "trivial": 300,
+   "name": "Steel Greatsword",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Steel Greatsword"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 8,
+     "name": "Steel Bar",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Flux",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Annealed Sword Mold",
+     "tool": false
+    }
+   ],
+   "station": "Anvil",
+   "notes": "",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Blacksmithing"
+  },
+  {
+   "id": "Blacksmithing|Trivial 275 – 295|Steel Maul|Steel Bar+Flux+Annealed Mace Mold",
+   "skill": "Blacksmithing",
+   "section": "Trivial 275 – 295",
+   "trivial": 300,
+   "name": "Steel Maul",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Steel Maul"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 8,
+     "name": "Steel Bar",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Flux",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Annealed Mace Mold",
      "tool": false
     }
    ],
@@ -37794,6 +37799,246 @@
     {
      "qty": 4,
      "name": "Rugged Spider Silk Thread",
+     "tool": false
+    }
+   ],
+   "station": "Loom",
+   "notes": "Unscrapable",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Tailoring"
+  },
+  {
+   "id": "Tailoring|Sturdy Spider Silk Armor|Sturdy Spider Silk Bracer|Fine Wool Bracer+Sturdy Spider Silk Thread",
+   "skill": "Tailoring",
+   "section": "Sturdy Spider Silk Armor",
+   "trivial": 105,
+   "name": "Sturdy Spider Silk Bracer",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Bracer"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Fine Wool Bracer",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Thread",
+     "tool": false
+    }
+   ],
+   "station": "Loom",
+   "notes": "Unscrapable",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Tailoring"
+  },
+  {
+   "id": "Tailoring|Sturdy Spider Silk Armor|Sturdy Spider Silk Gloves|- Fine Wool Gloves+Sturdy Spider Silk Thread",
+   "skill": "Tailoring",
+   "section": "Sturdy Spider Silk Armor",
+   "trivial": null,
+   "name": "Sturdy Spider Silk Gloves",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Gloves"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "- Fine Wool Gloves",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Thread",
+     "tool": false
+    }
+   ],
+   "station": "Loom",
+   "notes": "Unscrapable",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Tailoring"
+  },
+  {
+   "id": "Tailoring|Sturdy Spider Silk Armor|Sturdy Spider Silk Belt|Fine Wool Belt+Sturdy Spider Silk Thread",
+   "skill": "Tailoring",
+   "section": "Sturdy Spider Silk Armor",
+   "trivial": null,
+   "name": "Sturdy Spider Silk Belt",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Belt"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Fine Wool Belt",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Thread",
+     "tool": false
+    }
+   ],
+   "station": "Loom",
+   "notes": "Unscrapable",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Tailoring"
+  },
+  {
+   "id": "Tailoring|Sturdy Spider Silk Armor|Sturdy Spider Silk Boots|Fine Wool Boots+Sturdy Spider Silk Thread",
+   "skill": "Tailoring",
+   "section": "Sturdy Spider Silk Armor",
+   "trivial": null,
+   "name": "Sturdy Spider Silk Boots",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Boots"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Fine Wool Boots",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Thread",
+     "tool": false
+    }
+   ],
+   "station": "Loom",
+   "notes": "Unscrapable",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Tailoring"
+  },
+  {
+   "id": "Tailoring|Sturdy Spider Silk Armor|Sturdy Spider Silk Cap|Enchanted Wool Cap+Sturdy Spider Silk Thread",
+   "skill": "Tailoring",
+   "section": "Sturdy Spider Silk Armor",
+   "trivial": null,
+   "name": "Sturdy Spider Silk Cap",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Cap"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Enchanted Wool Cap",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Sturdy Spider Silk Thread",
+     "tool": false
+    }
+   ],
+   "station": "Loom",
+   "notes": "Unscrapable",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Tailoring"
+  },
+  {
+   "id": "Tailoring|Sturdy Spider Silk Armor|Sturdy Spider Silk Mantle|Fine Wool Mantle+Sturdy Spider Silk Thread",
+   "skill": "Tailoring",
+   "section": "Sturdy Spider Silk Armor",
+   "trivial": null,
+   "name": "Sturdy Spider Silk Mantle",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Mantle"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Fine Wool Mantle",
+     "tool": false
+    },
+    {
+     "qty": 2,
+     "name": "Sturdy Spider Silk Thread",
+     "tool": false
+    }
+   ],
+   "station": "Loom",
+   "notes": "Unscrapable",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Tailoring"
+  },
+  {
+   "id": "Tailoring|Sturdy Spider Silk Armor|Sturdy Spider Silk Pants|Fine Wool Pants+Sturdy Spider Silk Thread",
+   "skill": "Tailoring",
+   "section": "Sturdy Spider Silk Armor",
+   "trivial": 160,
+   "name": "Sturdy Spider Silk Pants",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Pants"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Fine Wool Pants",
+     "tool": false
+    },
+    {
+     "qty": 3,
+     "name": "Sturdy Spider Silk Thread",
+     "tool": false
+    }
+   ],
+   "station": "Loom",
+   "notes": "Unscrapable",
+   "salvage": false,
+   "url": "https://monstersandmemories.miraheze.org/wiki/Skill_Tailoring"
+  },
+  {
+   "id": "Tailoring|Sturdy Spider Silk Armor|Sturdy Spider Silk Robe|Fine Wool Robe+4x4Sturdy Spider Silk Thread",
+   "skill": "Tailoring",
+   "section": "Sturdy Spider Silk Armor",
+   "trivial": null,
+   "name": "Sturdy Spider Silk Robe",
+   "makes": 1,
+   "results": [
+    {
+     "qty": 1,
+     "name": "Sturdy Spider Silk Robe"
+    }
+   ],
+   "ingredients": [
+    {
+     "qty": 1,
+     "name": "Fine Wool Robe",
+     "tool": false
+    },
+    {
+     "qty": 1,
+     "name": "4x4Sturdy Spider Silk Thread",
      "tool": false
     }
    ],
